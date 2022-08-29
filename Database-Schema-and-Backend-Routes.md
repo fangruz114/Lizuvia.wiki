@@ -38,7 +38,25 @@
 ```DELETE /api/products/:id```
 - delete a product
 
-## Shopping Cart
+## Orders
+
+```GET /api/users/current/orders```
+- Return all orders placed by current user
+
+```GET /api/orders/:id```
+- Return order details for a specific order
+
+```POST /api/orders```
+- Checkout and create a order
+
+```PUT /api/orders/:id```
+- edit order details (edit products qty or remove product)
+
+```DELETE /api/orders/:id```
+- cancel an order placed by current user not more than 5 hours ago
+
+```DELETE /api/cart```
+- empty current user's shopping cart
 
 ```GET /api/cart```
 - Return all products in current user's shopping cart
@@ -52,8 +70,6 @@
 ```DELETE /api/cart/products/:id```
 - remove a product from current user's shopping cart
 
-```DELETE /api/cart```
-- empty current user's shopping cart
 
 ## Reviews
 
