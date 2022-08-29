@@ -21,12 +21,12 @@ Lizuvia, an e-commerce platform, is a website for users/companies to list their 
 - Logged in users can edit quantity and remove the products in their shopping carts.
 - Logged in users can view all the products in their shopping carts.
 
-5. Search & Filter
-All users can search products by entering keywords in the search bar.
-All users can filter products by select the filter condition on the left side panel of the product listing page.
+### 5. Search & Filter
+- All users can search products by entering keywords in the search bar.
+- All users can filter products by select the filter condition on the left side panel of the product listing page.
 
-6. Sort
-all users can sort the product list by prices or launch time.
+### 6. Sort
+- all users can sort the product list by prices or launch time.
 
 ### 7. Production README
 - Brief explanation of what the app is and does.
