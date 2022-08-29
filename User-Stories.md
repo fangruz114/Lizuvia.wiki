@@ -111,3 +111,6 @@
   - When I'm on the ```/products``` or ```/products/:category``` pages:
     - I can sort the products by price, high to low, low to high or "New Arrivals"
       - So I can find the products tailor to my need quickly.
+
+
+#### will update the bonus features for reviews and checkout later
