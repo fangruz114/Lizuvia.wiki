@@ -62,31 +62,33 @@
       - So that when I discontinue a product, I can easily remove it.
 
 
-## Shopping Cart
+## Orders
 
-### Add a product to my shopping cart
-- As a logged in user, I want to add an item to my shopping cart
+### Create an order:
+- As a logged in user, I want to be able to place an order.
   - When I'm on the ```/products/:id``` page:
     - I can add a product to the shopping cart
-      - So that I can checkout and purchase them
-
-### Viewing my shopping cart
-- As a logged in user, I want to be able to view all the products in my cart
   - When I'm on the ```/cart``` page:
-    - I can view all products and their quantities that I added to my cart.
-      - So I can make change to my shopping cart or checkout to purchase them.
+    - I can checkout and place an order for the items in my shopping cart.
 
-### Updating my shopping cart
-- As a logged in user, I want to be able to update the quantity for each product in my shopping cart
-  - When I'm on the ```/cart``` page:
-    - I can increase or decrease quantities for the products in my cart.
-      - So I can make change to my shopping cart for my final purchase decision.
+### Viewing my order history:
+- As a logged in user, I want to be able to view all my order history and order details
+  - When I'm on the ```/users/:id/orders``` page:
+    - I can see all my order history.
+    - I can see each order details by click on each order.
 
-### Deleting a item in my shopping cart:
-- As a logged in user, I want to be able to remove a item from my shopping cart.
-  - When I'm on the ```/cart``` page:
-    - I can remove any product in my shopping cart.
-      - So if I change mind and do not want it anymore, I can remove it from my shopping cart before I checkout
+
+### Updating my order:
+- As a logged in user, I want to be able to edit my order within certain time frame.
+  - When I'm on the ```/orders/:id``` or ```/users/:id/orders``` page:
+    - I can increase or decrease quantities for the products in my order, or cancel the items in my order.
+      - So I can make change to my order within certain time frame.
+
+### Canceling my order:
+- As a logged in user, I want to be able to cancel my order within certain time frame.
+  - When I'm on the ```/users/:id/orders``` page:
+    - I can cancel my order placed within certain time frame.
+      - So if I change mind, I can still cancel it.
 
 
 ## Search & Filter
@@ -111,6 +113,3 @@
   - When I'm on the ```/products``` or ```/products/:categories/:id``` pages:
     - I can sort the products by price, high to low, low to high or "New Arrivals"
       - So I can find the products tailor to my need quickly.
-
-
-## will update the bonus features for reviews and checkout later
