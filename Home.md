@@ -1,6 +1,6 @@
 ## Lizuvia Design Documents
 
-- [API Routes]()
+- [API Routes](https://github.com/fangruz114/Lizuvia/wiki/API-Documentation)
 - [Database Schema]()
 - [Feature List]()
 - [User Stories]()
