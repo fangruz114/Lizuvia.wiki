@@ -29,6 +29,18 @@
 ### Products by Category Page
 ```GET /products/categories/:id```
 
+### User Profile Page
+```GET /users/:id```
+
+### User Product Listing Page
+```GET /users/:id/products```
+
+### User Order History Page
+```GET /users/:id/orders```
+
+### User Order Details Page
+```GET /orders/:id```
+
 ### Shopping Cart Page
 ```GET /cart```
 
@@ -41,12 +53,5 @@
 ### Create New Product Page
 ```GET /new-products```
 
-### User Profile Page
-```GET /users/:id```
-
-### User Product Listing Page
-```GET /users/:id/products```
-
 ### User Edit Product Page
-```GET /products/:id/edit
-
+```GET /products/:id/edit```
