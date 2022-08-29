@@ -16,10 +16,10 @@ Lizuvia, an e-commerce platform, is a website for users/companies to list their 
 - Logged in users can edit and delete their own product listings.
 - All users can view product list page and detailed product page.
 
-### 4. Shopping Cart
-- Logged in users can add products into their shipping carts.
-- Logged in users can edit quantity and remove the products in their shopping carts.
-- Logged in users can view all the products in their shopping carts.
+### 4. Orders
+- Logged in users can checkout and purchase.
+- Logged in users can edit and cancel the order within 5 hours after they place the order.
+- Logged in users can view all the order history and order details.
 
 ### 5. Search & Filter
 - All users can search products by entering keywords in the search bar.
@@ -39,6 +39,5 @@ Lizuvia, an e-commerce platform, is a website for users/companies to list their 
 - Code snippets to highlight the best code
 
 ### 8. Bonus Features
-- Logged in users can checkout their shopping cart and place the orders, view their order history and details.
 - Logged in users can leave reviews for the products they purchased by clicking the "Leave Review" button in their order detail page.
 - Logged in users can upload images to their product list and reviews they wrote. Images will be hosted by AWS S3 Service.
