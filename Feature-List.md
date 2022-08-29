@@ -17,7 +17,7 @@ Lizuvia, an e-commerce platform, is a website for users/companies to list their 
 - All users can view product list page and detailed product page.
 
 ### 4. Orders
-- Logged in users can checkout and purchase.
+- Logged in users can checkout and purchase products.
 - Logged in users can edit and cancel the order within 5 hours after they place the order.
 - Logged in users can view all the order history and order details.
 
