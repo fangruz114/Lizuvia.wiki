@@ -99,12 +99,4 @@
 - return products that sorted by "Prices, low to high"
 - return products that sorted by "Prices, high to low"
 
-## Order & Order history
-
-```GET /api/users/current/orders```
-- Return all orders placed by current user
-
-```GET /api/orders/:id```
-- Return order details for a specific order
-
 
