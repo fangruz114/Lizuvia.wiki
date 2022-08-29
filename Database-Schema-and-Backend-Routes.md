@@ -40,7 +40,7 @@
 
 ## Orders
 
-```GET /api/users/current/orders```
+```GET /api/users/:id/orders```
 - Return all orders placed by current user
 
 ```GET /api/orders/:id```
@@ -48,15 +48,15 @@
 
 ```POST /api/orders```
 - Checkout and create a order
+```DELETE /api/cart```
+- empty current user's shopping cart
+- create an order and empty the shopping cart happens at the same time.
 
 ```PUT /api/orders/:id```
 - edit order details (edit products qty or remove product)
 
 ```DELETE /api/orders/:id```
 - cancel an order placed by current user not more than 5 hours ago
-
-```DELETE /api/cart```
-- empty current user's shopping cart
 
 ```GET /api/cart```
 - Return all products in current user's shopping cart
