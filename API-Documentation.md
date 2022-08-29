@@ -63,7 +63,7 @@ Returns the information about the current user that is logged in.
       "firstName": "Demo",
       "lastName": "Demo",
       "email": "demo@aa.io",
-      "buyingPower": 1000000.00
+      "role": "admin"
     }
     ```
 
@@ -101,7 +101,7 @@ information.
       "firstName": "Demo",
       "lastName": "Demo",
       "email": "demo@aa.io",
-      "buyingPower": 1000000.00,
+      "role": "admin"
       "token": ""
     }
     ```
@@ -201,7 +201,7 @@ user's information.
       "firstName": "Demo",
       "lastName": "Demo",
       "email": "demo@aa.io",
-      "buyingPower": 0,
+      "role": "customer"
       "token": ""
     }
     ```
@@ -243,15 +243,15 @@ user's information.
     }
     ```
 
-## Get all Watchlists created by the Current User
+## Get all products
 
-Return all the watchlists.
+Return all the products.
 
-- Require Authentication: true
+- Require Authentication: false
 - Request
 
   - Method: GET
-  - URL: /api/users/current-user/watchlists
+  - URL: /api/products
   - Body: none
 
 - Successful Response
@@ -263,37 +263,39 @@ Return all the watchlists.
     
     ```json
     {
-      "Watchlists": [
+      "Products": [
         {
           "id": 1,
-          "name": "FinTech",
-          "userId": 1
+          "name": "",
+          "descriptions": "",
         },
         {
           "id": 2,
-          "name": "Healthcare",
-          "userId": 1
+          "name": "",
+          "descriptions": "",
         }
       ]
     }
     ```
 
-## Create a Watchlist
+## Create a product
 
 Creates and returns a new watchlist.
 
 - Require Authentication: true
+- Require proper authorization: only admin can create a product
 - Request
 
   - Method: POST
-  - URL: /api/watchlists
+  - URL: /api/products
   - Headers:
     - Content-Type: application/json
   - Body:
 
     ```json
     {
-      "name": "FinTech"
+      "name": "",
+      "descriptions": "",
     }
     ```
 
@@ -308,7 +310,7 @@ Creates and returns a new watchlist.
     {
       "id": 1,
       "name": "FinTech",
-      "userId": 1
+      "descriptions": ""
     }
     ```
 
@@ -329,23 +331,23 @@ Creates and returns a new watchlist.
     }
     ```
 
-## Edit a Watchlist
+## Edit a product
 
 Updates and returns an edited watchlist.
 
 - Require Authentication: true
-- Require proper authorization: Watchlist must belong to the current user
+- Require proper authorization: only admin can edit a product
 - Request
 
   - Method: PUT
-  - URL: /api/watchlists/:watchlistId
+  - URL: /api/products/:productId
   - Headers:
     - Content-Type: application/json
   - Body:
 
     ```json
     {
-      "name": "Technology"
+      "name": ""
     }
     ```
 
@@ -360,7 +362,6 @@ Updates and returns an edited watchlist.
     {
       "id": 1,
       "name": "Technology",
-      "userId": 1
     }
     ```
 
@@ -381,7 +382,7 @@ Updates and returns an edited watchlist.
     }
     ```
 
-- Error response: Couldn't find a Watchlist with the specified id
+- Error response: Couldn't find a product with the specified id
 
   - Status Code: 404
   - Headers:
@@ -390,21 +391,21 @@ Updates and returns an edited watchlist.
 
     ```json
     {
-      "message": "Watchlist couldn't be found",
+      "message": "Product couldn't be found",
       "statusCode": 404
     }
     ```
 
-## Delete a Watchlist
+## Delete a Product
 
-Deletes an existing watchlist.
+Deletes an existing product.
 
 - Require Authentication: true
-- Require proper authorization: Watchlist must belong to the current user
+- Require proper authorization: only admin can delete a product
 - Request
 
   - Method: DELETE
-  - URL: /api/watchlists/:watchlistId
+  - URL: /api/products/:productId
   - Body: none
 
 - Successful Response
@@ -421,7 +422,7 @@ Deletes an existing watchlist.
     }
     ```
 
-- Error response: Couldn't find a Watchlist with the specified id
+- Error response: Couldn't find a Product with the specified id
 
   - Status Code: 404
   - Headers:
@@ -430,326 +431,7 @@ Deletes an existing watchlist.
 
     ```json
     {
-      "message": "Watchlist couldn't be found",
+      "message": "Product couldn't be found",
       "statusCode": 404
-    }
-    ```
-
-## Get all Stocks of a Watchlist specified by its id
-
-Returns the stocks of a watchlist specified by its id
-
-- Require Authentication: true
-- Request
-
-  - Method: GET
-  - URL: /api/watchlist/:watchlistId
-  - Body: none
-
-- Successful Response: If you ARE the creator of the watchlist, show all stocks of the watchlist.
-
-  - Status Code: 200
-  - Headers:
-    - Content-Type: application/json
-  - Body:
-
-    ```json
-    {
-      "Stocks": [
-        {
-          "id": 1,
-          "symbol": "APPL",
-          "watchlistId": 1
-        }
-      ]
-    }
-    ```
-
-- Error response: Couldn't find a Watchlist with the specified id
-
-  - Status Code: 404
-  - Headers:
-    - Content-Type: application/json
-  - Body:
-
-    ```json
-    {
-      "message": "Watchlist couldn't be found",
-      "statusCode": 404
-    }
-    ```
-
-## Add a Stock to a Watchlist specified by symbol
-
-Add a stock to a watchlist specified by symbol. 
-
-- Require Authentication: true
-- Request
-
-  - Method: POST
-  - URL: /api/watchlist/:watchlistId/stocks
-  - Headers:
-    - Content-Type: application/json
-  - Body: none
-
-- Successful Response
-
-  - Status Code: 200
-  - Headers:
-    - Content-Type: application/json
-  - Body:
-
-    ```json
-    {
-      "symbol": "AAPL"
-    }
-    ```
-
-- Error response: Couldn't find a Watchlist with the specified id
-
-  - Status Code: 404
-  - Headers:
-    - Content-Type: application/json
-  - Body:
-
-    ```json
-    {
-      "message": "Watchlist couldn't be found",
-      "statusCode": 404
-    }
-    ```
-
-- Error response: Watchlist already has a stock with this id/symbol
-
-- Status Code: 400
-  - Headers:
-    - Content-Type: application/json
-  - Body:
-
-    ```json
-    {
-      "message": "Watchlist already has this stock",
-      "statusCode": 400
-    }
-    ```
-
-## Delete a Stock from a Watchlist specified by id
-
-Delete a stock from a watchlist specified by id.
-
-- Require Authentication: true
-- Require proper authorization: Current User must be the creator of the watchlist
-- Request
-
-  - Method: DELETE
-  - URL: /api/watchlist/:watchlistId/stocks/:symbol
-  - Headers:
-    - Content-Type: application/json
-  - Body: none
-
-- Successful Response
-
-  - Status Code: 200
-  - Headers:
-    - Content-Type: application/json
-  - Body:
-
-    ```json
-    {
-      "message": "Successfully deleted stock from watchlist"
-    }
-    ```
-
-- Error response: Couldn't find a Watchlist with the specified id
-
-  - Status Code: 404
-  - Headers:
-    - Content-Type: application/json
-  - Body:
-
-    ```json
-    {
-      "message": "Watchlist couldn't be found",
-      "statusCode": 404
-    }
-    ```
-
--Error response: Watchlist does not contain this stock
-
- - Status Code: 404
-  - Headers:
-    - Content-Type: application/json
-    - Body:
-
-      ```json
-      {
-        "message": "Watchlist does not contain this stock",
-        "statusCode": 404
-      }
-      ```
-
-- Error response: Only the creator of a watchlist may remove a stock
-
-  - Status Code: 403
-  - Headers:
-    - Content-Type: application/json
-  - Body:
-
-    ```json
-    {
-      "message": "Only the creator of a watchlist may remove a stock",
-      "statusCode": 403
-    }
-    ```
-
-## Get a Users Portfolio specified by User Id
-
-Returns all portfolio transactions of a user, specified by its id
-
-- Require Authentication: true
-- Request
-
-  - Method: GET
-  - URL: /api/portfolio/:userId
-  - Body: none
-
-    ```json
-    {
-      "Assets": [
-        {
-          "id": 1,
-          "quantityOwned": 10,
-          "symbol": "AAPL",
-          "totalPurchasePrice": 560.7,
-          "userId": 1
-       },
-       {
-          "id": 2,
-          "quantityOwned": 70,
-          "symbol": "BOX",
-          "totalPurchasePrice": 1334.2,
-          "userId": 1
-       },
-     ]
-    }
-    ```
-- Error response: Couldn't find a User with the specified id
-
-  - Status Code: 404
-  - Headers:
-    - Content-Type: application/json
-  - Body:
-
-    ```json
-    {
-      "message": "User couldn't be found",
-      "statusCode": 404
-    }
-    ```
-
-## Purchase a Stock
-
-User buys a stock and the stock is added to the user's portfolio.
-
-- Require Authentication: true
-- Request
-
-  - Method: POST
-  - URL: /api/portfolio/:userId/stocks
-   - Headers:
-    - Content-Type: application/json
-  - Body:
-
-    ```json
-    {
-      "userId": 1,
-      "symbol": "AAPL",
-      "quantity": 2,
-      "price": 170
-    }
-    ```
-
-- Successful Response
-
-  - Status Code: 200
-  - Headers:
-    - Content-Type: application/json
-  - Body:
-
-    ```json
-    {
-      "id": 1,
-      "symbol": "AAPL",
-      "quantity": 2,
-      "price": 170
-    }
-    ```
-
-- Error response: Insufficient Funds
-
-  - Status Code: 404
-  - Headers:
-    - Content-Type: application/json
-  - Body:
-
-    ```json
-    {
-      "message": "Insufficient funds",
-      "statusCode": 404
-    }
-    ```
-
-## Sell a Stock
-
-User sells a stock and the stock is removed from the users portfolio.
-
-- Require Authentication: true
-- Request
-
-  - Method: DELETE
-  - URL: /api/portfolio/:userId/stocks/:symbol
-   - Headers:
-    - Content-Type: application/json
-    - Body: none
-
-- Successful Response
-
-  - Status Code: 200
-  - Headers:
-    - Content-Type: application/json
-  - Body:
-
-    ```json
-    {
-      "message": "Successfully sold stock",
-      "statusCode": 200
-    }
-    ```
-
-- Error response: Couldn't find a Stock with the specified symbol that the user owns.
-
-  - Status Code: 400
-  - Headers:
-    - Content-Type: application/json
-  - Body:
-
-    ```json
-    {
-      "message": "You do not own this stock",
-      "statusCode": 400
-    }
-    ```
-
-- Error response: Quantity being sold is greater than quantity owned
-
-  - Status Code: 400
-  - Headers:
-    - Content-Type: application/json
-  - Body:
-
-    ```json
-    {
-      "message": "You can not sell more stock than you own", 
-      "statusCode": 400
     }
     ```
