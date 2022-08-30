@@ -90,8 +90,32 @@
     - I can cancel my order placed within certain time frame.
       - So if I change mind, I can still cancel it.
 
+## Reviews
 
-## Search & Filter
+### Create a review to a product
+- As a logged in user, I want to review an product I purchased
+  - When I'm on the ```/orders/:id``` order detail page:
+    - I can add a review for each product I purchased
+      - So that I can provide feedback for product improvement
+
+### Viewing Reviews of one product
+- I want to be able to view a product's reviews
+  - When I'm on the ```/products/:id``` page:
+    - I can view the reviews of a product
+      - So that I can have better understanding about the product.
+
+### Updating my Review
+- As a logged in user, I want to be able to edit my review
+  - When I'm on the ```/users/:id/reviews``` page:
+    - I can update my review according to the shopping experience.
+      - So that I can provide updated feedback on the product.
+
+### Deleting my Review
+- As a logged in user, I want to be able to delete the reviews I posted
+  - When I'm on the ```/users/:id/reviews``` page
+    - I can delete a previously posted review
+
+## Search, Filter & Sort
 
 ### search keyword in the search bar
 - I want to be able to search products by keywords that I enter
@@ -105,11 +129,9 @@
     - I can filter the products within my selected price range and the specific colors that I want.
       - So I can find the products meet my requirements.
 
-
-## Sort
-
 ### sort products by "New Arrivals" or "Prices"
 - I want to be able to sort the products by price, high to low, low to high or "New Arrivals"
   - When I'm on the ```/products``` or ```/products/:categories/:id``` pages:
     - I can sort the products by price, high to low, low to high or "New Arrivals"
       - So I can find the products tailor to my need quickly.
+
