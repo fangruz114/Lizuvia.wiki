@@ -1,6 +1,6 @@
 # Database Schema
 
-![Lizuvio](https://user-images.githubusercontent.com/101694480/187288041-975df19a-ae1f-45e7-a758-acb5bf15898a.png)
+![Lizuvio](https://user-images.githubusercontent.com/101694480/187354937-da2b2f2f-2a90-4978-988a-16f9d2cff688.png)
 
 # Backend Routes
 
@@ -85,16 +85,12 @@
 ```DELETE /api/reviews/:id```
 - delete a review wrote by current user
 
-## Search & Filter
+## Search, Filter and Sort
 
 ```GET /api/products/search?:params```
-- products whose name, description or bullet points includes the search keywords
-- min price & max price
-- color filter
-
-## Sort
-
-``` GET /api/products```
+- return products whose name, description or bullet points includes the search keywords
+- return products whose prices are within the min & max price range
+- return products with the colors selected in filter
 - return products that sorted by "New Arrivals"
 - return products that sorted by "Prices, low to high"
 - return products that sorted by "Prices, high to low"
