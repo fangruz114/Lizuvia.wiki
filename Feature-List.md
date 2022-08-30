@@ -26,7 +26,7 @@ Lizuvia, an e-commerce platform, is a website for users/companies to list their 
 - Logged in users can edit and delete the reviews they wrote.
 - All users can view reviews for each products.
 
-### 5. Search, Filter && Sort
+### 6. Search, Filter && Sort
 - All users can search products by entering keywords in the search bar.
 - All users can filter products by select the filter condition on the left side panel of the product listing page.
 - all users can sort the product list by prices or launch time.
