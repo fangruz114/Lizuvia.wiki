@@ -21,11 +21,14 @@ Lizuvia, an e-commerce platform, is a website for users/companies to list their 
 - Logged in users can edit and cancel the order within 5 hours after they place the order.
 - Logged in users can view all the order history and order details.
 
-### 5. Search & Filter
+### 5. Reviews
+- Logged in users can write reviews for the products they purchased.
+- Logged in users can edit and delete the reviews they wrote.
+- All users can view reviews for each products.
+
+### 5. Search, Filter && Sort
 - All users can search products by entering keywords in the search bar.
 - All users can filter products by select the filter condition on the left side panel of the product listing page.
-
-### 6. Sort
 - all users can sort the product list by prices or launch time.
 
 ### 7. Production README
@@ -39,5 +42,5 @@ Lizuvia, an e-commerce platform, is a website for users/companies to list their 
 - Code snippets to highlight the best code
 
 ### 8. Bonus Features
-- Logged in users can leave reviews for the products they purchased by clicking the "Leave Review" button in their order detail page.
+- Logged in users can favor and un-favor the products, and see their favorite products in their profile page
 - Logged in users can upload images to their product list and reviews they wrote. Images will be hosted by AWS S3 Service.
