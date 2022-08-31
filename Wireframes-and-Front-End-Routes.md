@@ -27,7 +27,7 @@
 ```GET /products/:id```
 
 ### Products by Category Page
-```GET /products/categories/:id```
+```GET /products/categories/:category```
 
 ### User Profile Page
 ```GET /users/:id```
