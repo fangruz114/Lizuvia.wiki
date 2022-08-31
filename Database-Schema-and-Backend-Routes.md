@@ -23,7 +23,7 @@
 ```GET /api/products```
 - Return all products
 
-```GET /api/products/categories/:id```
+```GET /api/products/categories/:category```
 - Return all products in a specific category
 
 ```GET /api/products/:id```
