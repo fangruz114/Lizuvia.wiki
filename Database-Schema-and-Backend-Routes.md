@@ -64,7 +64,7 @@
 ```POST /api/cart/products/:id```
 - Add a product to current user's shopping cart
 
-```PUT /api/cart/products/:id```
+```PUT /api/cart/:id```
 - edit the quantity of a product in current user's shopping cart
 
 ```DELETE /api/cart/products/:id```
