@@ -40,7 +40,7 @@
 
 ## Orders
 
-```GET /api/users/:id/orders```
+```GET /api/orders```
 - Return all orders placed by current user
 
 ```GET /api/orders/:id```
