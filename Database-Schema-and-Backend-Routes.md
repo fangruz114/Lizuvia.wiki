@@ -50,7 +50,7 @@
 - Checkout and create a order
 ```DELETE /api/cart```
 - empty current user's shopping cart
-- create an order and empty the shopping cart happens at the same time.
+- create an order and empty the shopping cart happen at the same time.
 
 ```PUT /api/orders/:id```
 - edit order details (edit products qty or remove product)
