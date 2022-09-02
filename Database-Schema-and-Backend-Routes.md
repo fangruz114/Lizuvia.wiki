@@ -48,6 +48,7 @@
 
 ```POST /api/orders```
 - Checkout and create a order
+
 ```DELETE /api/cart```
 - empty current user's shopping cart
 - create an order and empty the shopping cart happen at the same time.
