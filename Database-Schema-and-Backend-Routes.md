@@ -1,6 +1,6 @@
 # Database Schema
 
-![Lizuvio](https://user-images.githubusercontent.com/101694480/187354937-da2b2f2f-2a90-4978-988a-16f9d2cff688.png)
+![Lizuvio](https://user-images.githubusercontent.com/101694480/188285435-9dc392df-b0fb-4f1d-bd4a-a176aea6efa9.png)
 
 # Backend Routes
 
