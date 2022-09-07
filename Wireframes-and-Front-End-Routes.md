@@ -36,7 +36,7 @@
 ```GET /users/:id/products```
 
 ### User Order History Page
-```GET /users/:id/orders```
+```GET /orders```
 
 ### User Order Details Page
 ```GET /orders/:id```
