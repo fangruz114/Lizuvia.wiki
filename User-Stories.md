@@ -123,12 +123,6 @@
     - I can search products by enter keywords in the search bar located in the Navigation bar.
       - So I can find the specific products I need
 
-### filter products by price and color
-- I want to be able to filter the products by price range and colors
-  - When I'm on the ```/products``` or ```/products/categories/:id``` pages:
-    - I can filter the products within my selected price range and the specific colors that I want.
-      - So I can find the products meet my requirements.
-
 ### sort products by "New Arrivals" or "Prices"
 - I want to be able to sort the products by price, high to low, low to high or "New Arrivals"
   - When I'm on the ```/products``` or ```/products/:categories/:id``` pages:
