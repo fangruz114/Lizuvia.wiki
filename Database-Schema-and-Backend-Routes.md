@@ -86,12 +86,10 @@
 ```DELETE /api/reviews/:id```
 - delete a review wrote by current user
 
-## Search, Filter and Sort
+## Search and Sort
 
 ```GET /api/products/search?:params```
 - return products whose name, description or bullet points includes the search keywords
-- return products whose prices are within the min & max price range
-- return products with the colors selected in filter
 - return products that sorted by "New Arrivals"
 - return products that sorted by "Prices, low to high"
 - return products that sorted by "Prices, high to low"
